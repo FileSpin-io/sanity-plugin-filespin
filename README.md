@@ -22,7 +22,7 @@ Two ways to use it. You can use both in the same Studio:
 Each editor signs in with their own FileSpin account. They see exactly what
 that account can see in FileSpin. No API key goes in your code or your dataset.
 
-- Supports Sanity Studio v5 and v6 (React 19)
+- Supports Sanity Studio v6 and v7 (React 19, Node.js 22.12 or later)
 - Works in light and dark mode
 - Read-only: the plugin never changes or deletes anything in FileSpin
 

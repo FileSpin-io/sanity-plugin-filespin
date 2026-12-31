@@ -5,6 +5,7 @@
   "keywords": [
     "sanity",
     "sanity-plugin",
+    "sanity-studio-plugin",
     "filespin",
     "dam",
     "digital-asset-management",
@@ -54,27 +55,27 @@
   },
   "devDependencies": {
     "@sanity/browserslist-config": "^1.0.5",
-    "@sanity/pkg-utils": "^13.0.12",
-    "@sanity/plugin-kit": "^10.1.1",
+    "@sanity/pkg-utils": "^14.3.8",
+    "@sanity/plugin-kit": "^12.3.0",
     "@types/node": "^22.20.6",
     "@types/react": "^19.3.1",
-    "oxfmt": "^0.73.0",
-    "oxlint": "^1.95.0",
+    "oxfmt": "^0.84.0",
+    "oxlint": "^1.100.0",
     "oxlint-tsgolint": "^7.0.2008",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
-    "sanity": "^6.25.0",
+    "sanity": "^7.1.0",
     "styled-components": "^6.7.0",
     "typescript": "^6.0.3"
   },
   "peerDependencies": {
-    "react": "^19.2",
-    "react-dom": "^19.2",
-    "sanity": "^5 || ^6.0.0-0",
-    "styled-components": "^6.1"
+    "react": "^19.2.2",
+    "react-dom": "^19.2.2",
+    "sanity": "^6.27.0 || ^7.0.0",
+    "styled-components": "^6.1.15"
   },
   "engines": {
-    "node": ">=20.19 <22 || >=22.12"
+    "node": ">=22.12"
   },
   "publishConfig": {
     "exports": {

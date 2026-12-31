@@ -1,5 +1,6 @@
 import {Box, Card, Text} from '@sanity/ui'
-import {DiffFromTo, type DiffComponent, type ObjectDiff} from 'sanity'
+import type {DiffComponent, ObjectDiff} from 'sanity'
+import {DiffFromTo} from 'sanity/_dangerously_use_private_internals_that_do_not_follow_semver/lazy'
 
 import type {FileSpinAssetValue} from '../types'
 import {AssetCard} from './AssetCard'
